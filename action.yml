@@ -1,0 +1,14 @@
+name: 'Cloud FinOps Idle GPU & VM Reaper'
+description: 'Detects orphaned volumes, unattached IPs, and idle compute instances with 1-click Slack/Teams kill approval.'
+author: 'Ricardo-BR-IT'
+branding:
+  icon: 'zap'
+  color: 'purple'
+inputs:
+  target_payload:
+    description: 'JSON or URL payload to process'
+    required: false
+    default: '{}'
+runs:
+  using: 'node20'
+  main: 'index.js'

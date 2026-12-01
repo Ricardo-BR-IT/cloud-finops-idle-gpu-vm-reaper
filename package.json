@@ -1,0 +1,10 @@
+{
+  "name": "@ricardo-br-it/cloud-finops-idle-gpu-vm-reaper",
+  "version": "1.0.0",
+  "description": "Detects orphaned volumes, unattached IPs, and idle compute instances with 1-click Slack/Teams kill approval.",
+  "main": "index.js",
+  "bin": {
+    "cloud-finops-idle-gpu-vm-reaper": "./index.js"
+  },
+  "license": "MIT"
+}
